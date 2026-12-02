@@ -1,0 +1,62 @@
+{
+  "title": "Disparition de Warren Buffett et tensions géopolitiques majeures ce mardi",
+  "description": "Le monde pleure Warren Buffett tandis que les crises persistent au Proche-Orient, en Ukraine et aux États-Unis.",
+  "paragraphs": [
+    "Le monde de la finance est en deuil après l'annonce de la mort de Warren Buffett. Surnommé le grand oracle de la finance et septième fortune mondiale selon Forbes, l'investisseur américain s'est éteint paisiblement ce mardi à l'âge de 96 ans. Célèbre pour sa philosophie d'investissement lente et régulière qui lui a permis de battre le marché pendant des décennies, il avait bâti Berkshire Hathaway avant de quitter ses fonctions de président en septembre dernier pour devenir président émérite.",
+    "Sur le plan géopolitique, les tensions restent vives à travers le globe. L'Assemblée générale des Nations unies a apporté son soutien à la fin de la présence jugée illégale d'Israël en Palestine, tout en réaffirmant l'autodétermination palestinienne et en s'opposant à l'occupation du Golan syrien. Parallèlement, le bureau des droits de l'homme de l'ONU a indiqué qu'Israël et le Hezbollah pourraient avoir commis des crimes de guerre lors du conflit au Liban, des accusations rejetées par Israël qui qualifie le rapport de biaisé. Dans la région, l'Arabie saoudite et le Qatar ont paraphé un pacte de défense visant à renforcer leur coordination conjointe face aux tensions croissantes.",
+    "En Europe et en Amérique, l'actualité est marquée par d'autres dossiers majeurs. Le secrétaire général de l'OTAN, Mark Rutte, a affirmé depuis Bruxelles que l'Alliance atlantique est plus puissante que la Russie et que le Kremlin ne peut briser leur unité. Aux États-Unis, le patron de Nvidia, Jensen Huang, a comparu devant des commissions du Congrès américain à Washington pour répondre aux questions concernant des informations sensibles et ses relations avec Singapour, tandis que le sud de la Californie fait face à une violente tempête menaçant la région de crues subites et d'inondations potentiellement mortelles, notamment dans le comté de Ventura et à Los Angeles."
+  ],
+  "sources": [
+    {
+      "name": "BBC News",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "name": "BBC News",
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "name": "Al Jazeera",
+      "title": "UN General Assembly backs end to Israel’s ‘unlawful presence’ in Palestine",
+      "link": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine?traffic_source=rss"
+    },
+    {
+      "name": "Al Jazeera",
+      "title": "Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination?traffic_source=rss"
+    },
+    {
+      "name": "Al Jazeera",
+      "title": "Warren Buffett, US investor who built Berkshire Hathaway, dies at 96",
+      "link": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss"
+    },
+    {
+      "name": "France 24",
+      "title": "Le milliardaire américain Warren Buffett, grand oracle de la finance, est mort",
+      "link": "https://www.france24.com/fr/am%C3%A9riques/20261201-fortune-etats-unis-milliardaire-americain-warren-buffett-mort-berkshire-hathaway"
+    },
+    {
+      "name": "France 24",
+      "title": "Nvidia, symbole de la guerre technologique entre les Etats-Unis et la Chine",
+      "link": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261201-nvidia-symbole-de-la-guerre-technologique-entre-les-etats-unis-et-la-chine"
+    },
+    {
+      "name": "France 24",
+      "title": "Avis de tempête sur le sud de la Californie",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261201-avis-de-temp%C3%AAte-sur-le-sud-de-la-californie"
+    },
+    {
+      "name": "France 24",
+      "title": "États-Unis : Los Angeles en alerte face aux risques d'inondations \"potentiellement mortelles\"",
+      "link": "https://www.france24.com/fr/am%C3%A9riques/20261201-etats-unis-los-angeles-californie-alerte-risques-inondations-potentiellement-mortelles-crues-tempete-el-nino-evacuation-intemperies"
+    },
+    {
+      "name": "Le Monde",
+      "title": "EN DIRECT, guerre en Ukraine : l’OTAN est « plus puissante » que la Russie, affirme Mark Rutte à l’adresse du Kremlin",
+      "link": "https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-l-otan-est-plus-puissante-que-la-russie-affirme-mark-rutte-dans-un-message-adresse-directement-au-kremlin_6816226_3210.html"
+    }
+  ],
+  "date": "2026-12-02"
+}
