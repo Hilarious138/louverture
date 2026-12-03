@@ -1,0 +1,27 @@
+{
+  "title": "Guerre en Ukraine : frappes meurtrières à Kiev et tensions accrues sur l'élargissement du conflit",
+  "description": "Une vague de frappes russes à Kiev touchant l'ambassade d'Allemagne ravive les craintes d'une extension de la guerre en Europe.",
+  "paragraphs": [
+    "Une série de frappes russes menées à travers l'Ukraine a fait 25 morts, selon un bilan communiqué par les autorités ukrainiennes ce mercredi. Le président Volodymyr Zelensky a qualifié ces attaques de drones d'actes de terreur délibérés et odieux. Parmi les dégâts matériels recensés dans la capitale figure notamment l'ambassade d'Allemagne, dont le bâtiment a été endommagé au cœur d'un quartier diplomatique déjà touché par le passé.",
+    "Cette offensive survient dans un contexte de tensions géographiques croissantes. Lors d'un sommet de l'OTAN réuni à Bruxelles, le secrétaire d'État américain a publiquement mis en garde contre le risque d'une propagation du conflit ukrainien vers d'autres nations alliées, alors que l'inquiétude grandit quant à de potentielles actions hostiles s'étendant directement sur le territoire de l'Alliance atlantique.",
+    "Les réactions internationales se multiplient face à cette escalade. Côté européen, ces bombardements répétés dans des zones sensibles de Kiev sont perçus comme une tentative manifeste de Moscou pour affaiblir le soutien occidental à l'Ukraine et éprouver la résilience des alliés de Kiev."
+  ],
+  "sources": [
+    {
+      "name": "BBC News",
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "name": "BBC News",
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "name": "Le Monde",
+      "title": "Guerre en Ukraine : en semant la terreur dans le quartier des ambassades à Kiev, Moscou provoque les alliés de Zelensky",
+      "link": "https://www.lemonde.fr/international/article/2026/12/03/guerre-en-ukraine-en-semant-la-terreur-dans-le-quartier-des-ambassades-a-kiev-moscou-provoque-les-allies-de-zelensky_6817812_3210.html"
+    }
+  ],
+  "date": "2026-12-03"
+}
