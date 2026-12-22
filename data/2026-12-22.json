@@ -1,0 +1,27 @@
+{
+  "title": "Washington adopte de strictes restrictions sur les puces d'IA malgré la fronde européenne et chinoise",
+  "description": "Le Congrès américain durcit le contrôle des exportations de puces, provoquant les critiques de l'Europe et de la Chine.",
+  "paragraphs": [
+    "Dans la foulée d'un scandale impliquant l'entreprise Nvidia, le Congrès américain a adopté lundi un nouveau projet de loi visant à restreindre les exportations de puces informatiques et de semi-conducteurs. Cette législation, conçue pour freiner la progression de la Chine dans le domaine de la course mondiale à l'intelligence artificielle, impose également des mesures similaires aux alliés des États-Unis.",
+    "Cette initiative unilatérale a immédiatement provoqué de vives réactions internationales. L'Union européenne a dénoncé ce texte comme une « atteinte massive » à sa souveraineté. De son côté, la Chine a vertement critiqué le projet de loi par l'intermédiaire de son ministère du Commerce, prévenant qu'elle prendrait des mesures de rétorsion si Washington décidait de persister dans cette voie.",
+    "Alors que ce dossier technologique et géopolitique cristallise les tensions entre grandes puissances, il illustre la volonté persistante de l'administration américaine de verrouiller sa supériorité stratégique dans le secteur technologique de pointe, au risque d'une confrontation ouverte avec ses partenaires européens et ses rivaux asiatiques."
+  ],
+  "sources": [
+    {
+      "name": "BBC News",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "name": "France 24",
+      "title": "Puces électroniques : après le scandale Nvidia, Washington durcit le ton face à la Chine",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-puces-%C3%A9lectroniques-apr%C3%A8s-le-scandale-nvidia-washington-durcit-le-ton-face-%C3%A0-la-chine"
+    },
+    {
+      "name": "Le Monde",
+      "title": "Les Etats-Unis veulent restreindre les exportations de puces informatiques, l’Europe dénonce une « atteinte massive » à sa souveraineté",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html"
+    }
+  ],
+  "date": "2026-12-22"
+}
