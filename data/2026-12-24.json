@@ -1,0 +1,43 @@
+{
+  "title": "Guerre en Ukraine : début d'une trêve de Noël sous le signe des accusations mutuelles",
+  "description": "Une trêve de 48 heures est entrée en vigueur entre la Russie et l'Ukraine pour Noël, tandis que Kiev et ses alliés plaident pour une prolongation.",
+  "paragraphs": [
+    "Une trêve de 48 heures est entrée en vigueur mercredi soir entre la Russie et l'Ukraine à l'occasion des fêtes de fin d'année. Cet accord de cessez-le-feu, qui doit s'étendre du 24 au 26 décembre, constitue le premier accord de ce type à être appliqué parmi ceux convenus entre Moscou, Kiev et Washington pour cette période. Les deux belligérants se sont engagés à cesser le feu tout en prévenant qu'ils riposteraient rapidement en cas de violation.",
+    "Dès le premier jour, la situation sur le terrain a donné lieu à des versions divergentes. Le président ukrainien Volodymyr Zelensky a rapporté une situation globalement calme dans le pays, tout en signalant des infractions imputées à la Russie. De son côté, le ministère russe de la Défense a également accusé l'armée ukrainienne d'avoir enfreint la trêve par le biais de tirs d'artillerie et d'attaques de drones.",
+    "En parallèle, des discussions diplomatiques se poursuivent pour prolonger ces dispositions. L'Ukraine, ainsi que plusieurs pays alliés européens tels que le Royaume-Uni et la France, font pression pour que ce cessez-le-feu actuel soit étendu pour une durée de deux semaines, voire au-delà du mois de janvier.",
+    "Par ailleurs, l'actualité autour du conflit est marquée par d'autres tensions technologiques et logistiques. L'entreprise SpaceX, dirigée par Elon Musk, a justifié la restriction des vitesses de ses satellites en Ukraine en invoquant des activités de drones non autorisées de grande envergure menées par Kiev. En outre, sur le plan international, les États-Unis et la Chine ont convenu de prolonger leur propre trêve commerciale de six mois, alors même que Washington envisage de durcir les restrictions sur l'exportation de puces électroniques."
+  ],
+  "sources": [
+    {
+      "name": "BBC News",
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "name": "BBC News",
+      "title": "US and China agree to extend trade truce by six months",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "name": "BBC News",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "name": "France 24",
+      "title": "Début de la trêve de 48 heures pour Noël entre la Russie et l'Ukraine",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-d%C3%A9but-de-la-tr%C3%AAve-de-48-heures-pour-no%C3%ABl-entre-la-russie-et-l-ukraine"
+    },
+    {
+      "name": "Le Monde",
+      "title": "EN DIRECT, guerre en Ukraine : Kiev et Moscou s’accusent mutuellement de violer la trêve de Noël, entrée en vigueur mercredi soir",
+      "link": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-volodymyr-zelensky-appelle-a-prolonger-la-treve-de-noel-et-a-ne-pas-reprendre-les-combats_6823647_3210.html"
+    },
+    {
+      "name": "Le Monde",
+      "title": "En Ukraine, les images de la première nuit de trêve respectée à l’occasion des fêtes",
+      "link": "https://www.lemonde.fr/international/video/2026/12/24/en-ukraine-les-images-de-la-premiere-nuit-de-treve-respectee-a-l-occasion-des-fetes_6825051_3210.html"
+    }
+  ],
+  "date": "2026-12-24"
+}
