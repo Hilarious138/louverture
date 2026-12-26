@@ -1,0 +1,62 @@
+{
+  "title": "Reprise des hostilités en Ukraine et tensions accrues à l'international",
+  "description": "La trêve de Noël prend fin en Ukraine avec de nouvelles frappes russes, tandis que la situation reste tendue dans plusieurs régions du monde.",
+  "paragraphs": [
+    "La trêve de Noël conclue en Ukraine n'aura pas résisté au-delà des deux jours convenus. Moins d'une heure après la fin de cette période de cessez-le-feu, la Russie a mené une série de frappes aériennes à travers le pays. À Kiev, un bombardement a entraîné la mort d'une personne et fait treize blessés, tout en provoquant une coupure de l'approvisionnement en eau dans une large partie de la capitale ukrainienne. D'autres attaques ont également été signalées dans les régions de Zaporizhzhia et d'Odessa, selon les informations rapportées par plusieurs sources.",
+    "Au-delà du front ukrainien, l'actualité internationale est marquée par plusieurs foyers de crise et des tensions géopolitiques persistantes. Dans les Caraïbes, un navire de guerre américain, l'USS Hershel 'Woody' Williams, a été repéré au large de Cuba à proximité de plages et de la zone de Guantanamo Bay. Cette présence intervient alors que les exercices militaires des États-Unis se multiplient dans la région, suscitant des réactions sur fond de menaces et de condamnations de la part de la Chine qui exhorte Washington à cesser ses pressions.",
+    "Sur le front humanitaire et sécuritaire, d'autres théâtres connaissent des développements critiques. En République démocratique du Congo, l'épidémie d'Ebola dépasse le seuil funeste des 7 000 décès, avec un taux de létalité supérieur à 50 %, l'Organisation mondiale de la santé alertant sur l'impact négatif des conflits armés dans l'est du pays sur les efforts de confinement. Parallèlement, au Tchad, l'armée déplore la perte de 56 soldats tués dans le cadre d'une attaque imputée à Boko Haram dans la région du lac Tchad, près de la frontière avec le Niger."
+  ],
+  "sources": [
+    {
+      "name": "BBC News",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "name": "BBC News",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "name": "Al Jazeera",
+      "title": "Ebola death toll surpasses 7,000 in DR Congo",
+      "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss"
+    },
+    {
+      "name": "Al Jazeera",
+      "title": "China says US must ‘stop threatening Cuba’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss"
+    },
+    {
+      "name": "Al Jazeera",
+      "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+      "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss"
+    },
+    {
+      "name": "Al Jazeera",
+      "title": "Chad says 56 soldiers killed in Boko Haram attack",
+      "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
+    },
+    {
+      "name": "France 24",
+      "title": "Le navire de guerre américain USS Hershel \"Woody\" Williams repéré au large de Cuba",
+      "link": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba"
+    },
+    {
+      "name": "France 24",
+      "title": "Guerre en Ukraine : \"La trêve n’a pas survécu aux deux jours convenus\"",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-guerre-en-ukraine-la-tr%C3%AAve-n-a-pas-surv%C3%A9cu-aux-deux-jours-convenus"
+    },
+    {
+      "name": "Le Monde",
+      "title": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque aérienne russe sur Kiev s’alourdit à un mort et 13 blessés",
+      "link": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-aerienne-russe-sur-kiev-s-alourdit-a-un-mort-et-13-blesses_6823647_3210.html"
+    },
+    {
+      "name": "Le Monde",
+      "title": "Ebola en République démocratique du Congo : l’épidémie a fait plus de 7 000 morts, malgré des « signes positifs » dans quatre provinces",
+      "link": "https://www.lemonde.fr/afrique/article/2026/12/26/ebola-en-republique-democratique-du-congo-l-epidemie-a-fait-plus-de-7-000-morts-malgre-des-signes-positifs-dans-quatre-provinces_6825496_3212.html"
+    }
+  ],
+  "date": "2026-12-26"
+}
